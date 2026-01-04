@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panier d'achat - Design Moderne</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <div class="header-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center py-5">
+                    <div class="header-content">
+                        <i class="bi bi-cart-check-fill header-icon"></i>
+                        <h1 class="header-title">Mon Panier</h1>
+                        <p class="header-subtitle">Votre sélection d'articles</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <div class="container py-4">
+            <div class="row g-4" id="cartItems">
+                <!-- Article 1 -->
+                <div class="col-12 col-lg-6 col-xl-4">
+                    <div class="product-card cart-item" data-id="1" data-price="19.99">
+                        <div class="product-badge">Premium</div>
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400" alt="Article Premium" class="product-image">
+                            <button class="like-btn btn-like" aria-label="Aimer cet article">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-name">Article Premium</h3>
+                            <p class="product-description">Qualité supérieure avec garantie</p>
+                            <div class="product-price-section">
+                                <span class="product-price-label">Prix unitaire</span>
+                                <span class="product-price">19,99 MAD</span>
+                            </div>
+                            <div class="quantity-section">
+                                <label class="quantity-label">Quantité</label>
+                                <div class="quantity-controls">
+                                    <button class="quantity-btn minus" aria-label="Diminuer la quantité">
+                                        <i class="bi bi-dash"></i>
+                                    </button>
+                                    <span class="quantity" data-quantity="0">0</span>
+                                    <button class="quantity-btn plus" aria-label="Augmenter la quantité">
+                                        <i class="bi bi-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-total-section">
+                                <span class="total-label">Total</span>
+                                <span class="item-total-price">0,00 MAD</span>
+                            </div>
+                            <button class="delete-btn" aria-label="Supprimer l'article">
+                                <i class="bi bi-trash3 me-2"></i>Supprimer
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 2 -->
+                <div class="col-12 col-lg-6 col-xl-4">
+                    <div class="product-card cart-item" data-id="2" data-price="29.99">
+                        <div class="product-badge badge-popular">Populaire</div>
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400" alt="Article Standard" class="product-image">
+                            <button class="like-btn btn-like" aria-label="Aimer cet article">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-name">Article Standard</h3>
+                            <p class="product-description">Choix populaire et fiable</p>
+                            <div class="product-price-section">
+                                <span class="product-price-label">Prix unitaire</span>
+                                <span class="product-price">29,99 MAD</span>
+                            </div>
+                            <div class="quantity-section">
+                                <label class="quantity-label">Quantité</label>
+                                <div class="quantity-controls">
+                                    <button class="quantity-btn minus" aria-label="Diminuer la quantité">
+                                        <i class="bi bi-dash"></i>
+                                    </button>
+                                    <span class="quantity" data-quantity="0">0</span>
+                                    <button class="quantity-btn plus" aria-label="Augmenter la quantité">
+                                        <i class="bi bi-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-total-section">
+                                <span class="total-label">Total</span>
+                                <span class="item-total-price">0,00 MAD</span>
+                            </div>
+                            <button class="delete-btn" aria-label="Supprimer l'article">
+                                <i class="bi bi-trash3 me-2"></i>Supprimer
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 3 -->
+                <div class="col-12 col-lg-6 col-xl-4">
+                    <div class="product-card cart-item" data-id="3" data-price="15.50">
+                        <div class="product-badge badge-new">Nouveau</div>
+                        <div class="product-image-wrapper">
+                            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400" alt="Article Basique" class="product-image">
+                            <button class="like-btn btn-like" aria-label="Aimer cet article">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                        <div class="product-content">
+                            <h3 class="product-name">Article Basique</h3>
+                            <p class="product-description">Économique et efficace</p>
+                            <div class="product-price-section">
+                                <span class="product-price-label">Prix unitaire</span>
+                                <span class="product-price">15,50 MAD</span>
+                            </div>
+                            <div class="quantity-section">
+                                <label class="quantity-label">Quantité</label>
+                                <div class="quantity-controls">
+                                    <button class="quantity-btn minus" aria-label="Diminuer la quantité">
+                                        <i class="bi bi-dash"></i>
+                                    </button>
+                                    <span class="quantity" data-quantity="0">0</span>
+                                    <button class="quantity-btn plus" aria-label="Augmenter la quantité">
+                                        <i class="bi bi-plus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-total-section">
+                                <span class="total-label">Total</span>
+                                <span class="item-total-price">0,00 MAD</span>
+                            </div>
+                            <button class="delete-btn" aria-label="Supprimer l'article">
+                                <i class="bi bi-trash3 me-2"></i>Supprimer
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cart Summary -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div class="summary-card">
+                        <div class="summary-content">
+                            <div class="summary-icon">
+                                <i class="bi bi-receipt-cutoff"></i>
+                            </div>
+                            <div class="summary-details">
+                                <h3 class="summary-title">Total du Panier</h3>
+                                <p class="summary-subtitle">Montant total de vos articles</p>
+                            </div>
+                            <div class="summary-total">
+                                <span class="summary-amount" id="cartTotal">0,00 MAD</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
